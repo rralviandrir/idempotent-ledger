@@ -1,0 +1,13 @@
+{
+  "name": "idempotent-ledger",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Small clean-room model of replay-safe account credits and debits with idempotency keys.",
+  "scripts": {
+    "test": "node --test test/ledger.test.ts"
+  },
+  "engines": {
+    "node": ">=23"
+  }
+}
